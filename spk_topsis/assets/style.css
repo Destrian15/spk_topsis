@@ -1,0 +1,79 @@
+/* Warna teks default navbar agar tidak terlalu putih polos (silau) */
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.7) !important;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+/* EFEK HOVER: Menyala Kuning & Background Sedikit Terang */
+.navbar-nav .nav-link:hover {
+    color: #fbbf24 !important; /* Kuning menyala */
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transform: translateY(-2px);
+}
+
+/* STATE AKTIF: Menu yang sedang dipilih */
+.active-nav {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+}
+
+/* Animasi Tombol Hitung */
+.btn-glow {
+    transition: all 0.3s ease;
+}
+
+.btn-glow:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(251, 191, 36, 0.5) !important;
+}
+
+/* Perbaikan untuk tampilan Mobile */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: #1e1b4b;
+        padding: 1rem;
+        border-radius: 15px;
+        margin-top: 10px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+    }
+}
+/* Background tabel dan hover effect */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc !important;
+}
+
+/* Badge Subtitle (Soft Colors) */
+.bg-info-subtle {
+    background-color: #e0f2fe !important;
+}
+.text-info {
+    color: #0369a1 !important;
+}
+
+/* Tombol Aksi di dalam tabel */
+.btn-white {
+    background: #fff;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+}
+.btn-white:hover {
+    background: #f1f5f9;
+}
+
+/* Modal styling */
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+.form-control:focus, .form-select:focus {
+    border-color: #312e81;
+    box-shadow: 0 0 0 0.25rem rgba(49, 46, 129, 0.1);
+}
